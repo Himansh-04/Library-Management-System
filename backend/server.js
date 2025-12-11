@@ -20,11 +20,11 @@ app.use(cors());
 app.use(express.json());
 
 // API Routes
-app.use("/api/test", testRoutes);
-app.use("/api/members", memberRoutes);
+app.use("/test", testRoutes);
+app.use("/members", memberRoutes);
 
-app.use("/api/payments", paymentRoutes);
-app.use("/api/dashboard", dashboardRoutes);
+app.use("/payments", paymentRoutes);
+app.use("/dashboard", dashboardRoutes);
 
 // app.use("/api/payments", paymentRoutes); // (we will enable this soon)
 
